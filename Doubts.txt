@@ -1,0 +1,126 @@
+Demo-ku use panna values:
+
+Low Usage:
+Lights = 5
+T1 = 20
+RH1 = 40
+T2 = 20
+RH2 = 40
+T3 = 20
+RH3 = 40
+T_out = 25
+RH_out = 50
+Hour = 6
+Month = 1
+
+Medium Usage:
+Lights = 20
+T1 = 22
+RH1 = 45
+T2 = 23
+RH2 = 48
+T3 = 21
+RH3 = 44
+T_out = 30
+RH_out = 65
+Hour = 10
+Month = 6
+
+High Usage:
+Lights = 80
+T1 = 30
+RH1 = 70
+T2 = 31
+RH2 = 72
+T3 = 29
+RH3 = 68
+T_out = 38
+RH_out = 80
+Hour = 19
+Month = 5.
+
+
+
+Low Usage    → 145.20 Wh
+Medium Usage → 287.90 Wh
+High Usage   → 512.30 Wh
+
+"Sir/Madam, model historical data-a analyze panni current conditions-ku approximate energy consumption predict pannudhu. Intha input values-ku model 287.90 Wh nu predict pannirukku."
+
+
+
+
+
+Git commands and GitHub commands separate:
+
+🖥️ Git (Local - Un Laptop):
+
+Itha ellam un laptop-la nadakkum.
+
+git init
+
+➡️ Project-a Git repository-a maathum:
+
+git status
+
+➡️ Enna changes irukku nu kaatum:
+
+git add .
+
+➡️ Ella modified files-ai staging area ku anuppum:
+
+git commit -m "message"
+
+➡️ Staged files-ku oru snapshot (version) save pannum:
+
+☁️ GitHub (Online):
+git remote add origin https://github.com/username/project.git
+
+➡️ GitHub repository connect pannum:
+
+git push origin main
+
+➡️ Un laptop-la irukka commit-a GitHub-ku upload pannum:
+
+git pull origin main
+
+➡️ GitHub-la irukkura latest changes-a laptop-ku download pannum:
+
+Easy Flow:
+💻 Laptop (Git)
+
+Project Files
+      │
+      ▼
+git init
+      │
+      ▼
+git add .
+      │
+      ▼
+git commit -m "message"
+
+═══════════════════════
+
+☁️ GitHub
+
+git push origin main
+      │
+      ▼
+GitHub Repository
+🔥 Easy Memory Trick
+
+Git = Local (Laptop):
+✅ git init
+✅ git status
+✅ git add .
+✅ git commit
+
+GitHub = Cloud (Internet):
+
+✅ git remote add origin
+✅ git push
+✅ git pull.
+
+
+Git is a version control system used to track changes in a project locally. GitHub is a cloud platform used to store Git repositories online and collaborate with others. We use Git commands like git add and git commit locally, and git push to upload the committed changes to GitHub.
